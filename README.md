@@ -24,7 +24,8 @@ What works on this TV without ADB:
 | Developer options | No Build row in the TV's own settings. On the other owner's unit, Android's Developer options page crashes | Owner; same thread |
 | RAM / storage | Sold as 512 MB / 4 GB. Measured: 475 MB RAM with about 250 MB free at idle; 1.31 GB of app storage with about 775 MB free | [Flipkart](https://www.flipkart.com/vw-101-cm-40-inch-qled-full-hd-smart-android-tv-2026/p/itm0eced76d625e9); CPU Info app on the TV, 30 Dec 2026 |
 | CPU | 4 cores at about 1 GHz, 32-bit | CPU Info app |
-| Screen | Android draws apps at 1280x720 and the TV stretches that to the Full HD panel | CPU Info app |
+| Screen | The panel is Full HD: a single-pixel test pattern sent at 1920x1080 over HDMI showed clean, even lines. Android itself draws apps at 1280x720 and the TV stretches that | Test pattern from the laptop, 30 Dec 2026; CPU Info app |
+| HDMI input | Works at 1920x1080, 60 Hz. The TV's self-description (EDID) is generic and prefers a broken 1080p 33 Hz mode, so set 60 Hz on the source | Read over HDMI with `edid-decode` |
 | Bluetooth | The TV reports Bluetooth and Bluetooth LE as present, but Settings shows no Bluetooth menu. Not yet tested | CPU Info app; owner |
 | Play Store | Listed as present | [Smartprix](https://www.smartprix.com/tvs/vw-spectra-series-40-inch-full-hd-smart-qled-ppd1ypbq3a00) |
 | Preinstalled extras | "Cloud TV", "Playwall & Movie Box" | [manuals.plus](https://manuals.plus/asin/B0GXNND5DS) |
