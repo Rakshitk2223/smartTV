@@ -11,7 +11,10 @@ Clean up, speed up and customise a VW (Visio World) VW40AQ3 40" Full HD TV over 
 | | What we know | Source |
 |---|---|---|
 | Name on the network | `diablo` | Owner |
-| Android version | 14, not yet confirmed | Owner; no listing states a version |
+| Android version | Shows 14, but really Android 9 (SDK 28) with a fake version number | Another owner's ADB readout of the same firmware, `20260907173638` ([free-my-tv #513](https://github.com/simbasjungles/free-my-tv/issues/513)) |
+| Chip / firmware | HiSilicon Hi3751V352E, Mali-450 GPU, KitKing firmware | Same thread; GPU from the TV's own info page |
+| Home screen | KitKing launcher, `com.kitking.geminiplusluancher` | Same thread |
+| Developer options | No Build row in the TV's own settings. On the other owner's unit, Android's Developer options page crashes | Owner; same thread |
 | RAM / storage | 512 MB / 4 GB | [Flipkart](https://www.flipkart.com/vw-101-cm-40-inch-qled-full-hd-smart-android-tv-2026/p/itm0eced76d625e9), the only listing that gives RAM |
 | Play Store | Listed as present | [Smartprix](https://www.smartprix.com/tvs/vw-spectra-series-40-inch-full-hd-smart-qled-ppd1ypbq3a00) |
 | Preinstalled extras | "Cloud TV", "Playwall & Movie Box" | [manuals.plus](https://manuals.plus/asin/B0GXNND5DS) |

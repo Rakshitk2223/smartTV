@@ -38,7 +38,7 @@ If Cloud TV turns out to be the home screen, treat it as the launcher in step 4.
 
 1. Install a light launcher. Candidates: [TV Launcher](https://f-droid.org/packages/com.tvlauncher) (low RAM, Android 5+), Projectivy (more features, heavier), or a tiny custom one.
 2. Set it as home, reboot, and confirm the Home button opens it.
-3. Only then disable the old one. Doing this in the wrong order gives a black screen.
+3. **Never disable the KitKing launcher (`com.kitking.geminiplusluancher`).** Another TV with the same chip got stuck on its logo once its stock launcher was off, and a factory reset did not fix it ([free-my-tv #513](https://github.com/simbasjungles/free-my-tv/issues/513), #574). Only change which launcher is the default. Leave KitKing middleware and the `com.hisilicon.*` TV packages alone too.
 
 ## 5. Tune
 
@@ -53,4 +53,8 @@ Turn off USB and Wireless debugging. Leaving it on gives anyone on the Wi-Fi a w
 
 ## Loose end
 
-One device on the home network looked like the TV: its Wi-Fi chip is from AltoBeam, and it had one unidentified open port, 4321. Match it against the IP in the TV's settings. If it is the TV, find out which app opened that port.
+One device on the home network looked like the TV: its Wi-Fi chip is from AltoBeam, and it had one unidentified open port, 4321. Match it against the IP in the TV's settings. If it is the TV, find out which app opened that port. A likely suspect is KitKing's phone-remote app, `com.kitking.tvremote`.
+
+## Factory menu
+
+MENU then 1 1 4 7 on the remote opens a factory menu on this TV, but two owners found no ADB switch in it. Do not change anything in it. On similar boards, some items in that menu cause a factory reset or can brick the TV.
