@@ -1,0 +1,45 @@
+# smartTV
+
+Clean up, speed up and customise a VW (Visio World) VW40AQ3 40" Full HD TV over ADB, Android's official debugging connection.
+
+**Status, 30 Dec 2026:** research done, scripts written. Nothing on the TV has been touched and no backup exists yet.
+
+**Run this from a personal computer only.** Do not install ADB on the office laptop.
+
+## The TV
+
+| | What we know | Source |
+|---|---|---|
+| Name on the network | `diablo` | Owner |
+| Android version | 14, not yet confirmed | Owner; no listing states a version |
+| RAM / storage | 512 MB / 4 GB | [Flipkart](https://www.flipkart.com/vw-101-cm-40-inch-qled-full-hd-smart-android-tv-2026/p/itm0eced76d625e9), the only listing that gives RAM |
+| Play Store | Listed as present | [Smartprix](https://www.smartprix.com/tvs/vw-spectra-series-40-inch-full-hd-smart-qled-ppd1ypbq3a00) |
+| Preinstalled extras | "Cloud TV", "Playwall & Movie Box" | [manuals.plus](https://manuals.plus/asin/B0GXNND5DS) |
+| Wi-Fi | On 2.4 GHz | Owner |
+
+Expect RAM to be the limit if 512 MB is right. Every background app removed matters, and a heavy replacement home screen could make things worse.
+
+## What is possible
+
+| Possible | Not realistic |
+|---|---|
+| Turn off unwanted apps and background services | More RAM, or 4K |
+| Replace the home screen with a plain one, no ads or suggestions | Installing a different operating system |
+| Shorten animations, free up storage | A full firmware image backup without root |
+| Block many ads with a private DNS setting | Blocking ads inside YouTube with DNS |
+| Install other apps, control the TV from a computer | |
+
+Do not root it. It can drop Netflix to standard definition ([source](https://tv.cobanov.dev/en/)).
+
+A real example, a Mi TV on Android 9: [before](https://bhupixb.github.io/_astro/cluttered-home.CHYU0yJm_umxPs.webp), [after](https://bhupixb.github.io/_astro/minimal-launcher.DxJ7oxNb_Z2uj62W.webp), [write-up](https://bhupixb.github.io/blog/11-minimal-mitv-launcher/).
+
+## Start here
+
+1. **On the TV:** Settings > System (or Device Preferences) > About. Photograph the page, then press OK on "Build" seven times.
+2. **On the TV:** Developer options > turn on USB debugging, and Wireless debugging if it is listed.
+3. **On the TV:** Settings > Network > note the IP address.
+4. **On the personal computer**, on the same Wi-Fi: install Google's [platform-tools](https://developer.android.com/tools/releases/platform-tools).
+5. Connect with `adb connect <tv-ip>:5555` and accept the prompt on the TV. If Wireless debugging shows a pairing code, run `adb pair <tv-ip>:<pairing-port>` first, then `adb connect` with the port on the main Wireless debugging page.
+6. Back up: `bash scripts/backup.sh <tv-ip>:<port> --apks`
+
+Then follow [PLAN.md](PLAN.md). The scripts need bash: Mac, Linux, or Git Bash on Windows.
