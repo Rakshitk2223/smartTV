@@ -2,7 +2,9 @@
 
 Clean up, speed up and customise a VW (Visio World) VW40AQ3 40" Full HD TV over ADB, Android's official debugging connection.
 
-**Status, 30 Dec 2026:** ADB is blocked. The Developer options page closes as soon as it opens, the same as on two other owners' VW40AQ3 units, so the scripts cannot run yet and no backup exists. The only change on the TV so far is one installed app, Activity Launcher. See [RESEARCH.md](RESEARCH.md) for what other owners did.
+**Status, 30 Dec 2026:** wrapped up for now. The TV has a plain home screen (TV Launcher), the panel is confirmed Full HD, and a laptop over HDMI runs at 1080p 60 Hz. What is left is the slow 2.4 GHz Wi-Fi, which a LAN cable would fix, and ADB, which is blocked. Every change is in [CHANGES.md](CHANGES.md).
+
+ADB is blocked. The Developer options page closes as soon as it opens, the same as on two other owners' VW40AQ3 units, so the scripts cannot run yet and no backup exists. The only change on the TV so far is one installed app, Activity Launcher. See [RESEARCH.md](RESEARCH.md) for what other owners did.
 
 What works on this TV without ADB:
 
