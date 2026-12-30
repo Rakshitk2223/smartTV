@@ -22,10 +22,13 @@ What works on this TV without ADB:
 | Chip / firmware | HiSilicon Hi3751V352E, Mali-450 GPU, KitKing firmware | Same thread; GPU from the TV's own info page |
 | Home screen | KitKing launcher, `com.kitking.geminiplusluancher` | Same thread |
 | Developer options | No Build row in the TV's own settings. On the other owner's unit, Android's Developer options page crashes | Owner; same thread |
-| RAM / storage | 512 MB / 4 GB | [Flipkart](https://www.flipkart.com/vw-101-cm-40-inch-qled-full-hd-smart-android-tv-2026/p/itm0eced76d625e9), the only listing that gives RAM |
+| RAM / storage | Sold as 512 MB / 4 GB. Measured: 475 MB RAM with about 250 MB free at idle; 1.31 GB of app storage with about 775 MB free | [Flipkart](https://www.flipkart.com/vw-101-cm-40-inch-qled-full-hd-smart-android-tv-2026/p/itm0eced76d625e9); CPU Info app on the TV, 30 Dec 2026 |
+| CPU | 4 cores at about 1 GHz, 32-bit | CPU Info app |
+| Screen | Android draws apps at 1280x720 and the TV stretches that to the Full HD panel | CPU Info app |
+| Bluetooth | The TV reports Bluetooth and Bluetooth LE as present, but Settings shows no Bluetooth menu. Not yet tested | CPU Info app; owner |
 | Play Store | Listed as present | [Smartprix](https://www.smartprix.com/tvs/vw-spectra-series-40-inch-full-hd-smart-qled-ppd1ypbq3a00) |
 | Preinstalled extras | "Cloud TV", "Playwall & Movie Box" | [manuals.plus](https://manuals.plus/asin/B0GXNND5DS) |
-| Wi-Fi | On 2.4 GHz | Owner |
+| Wi-Fi | 2.4 GHz only. The TV reports no 5 GHz support and lists only the 2.4 GHz network | CPU Info app; owner |
 
 Expect RAM to be the limit if 512 MB is right. Every background app removed matters, and a heavy replacement home screen could make things worse.
 
