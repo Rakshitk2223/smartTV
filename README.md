@@ -2,7 +2,14 @@
 
 Clean up, speed up and customise a VW (Visio World) VW40AQ3 40" Full HD TV over ADB, Android's official debugging connection.
 
-**Status, 30 Dec 2026:** research done, scripts written. Nothing on the TV has been touched and no backup exists yet.
+**Status, 30 Dec 2026:** ADB is blocked. The Developer options page closes as soon as it opens, the same as on two other owners' VW40AQ3 units, so the scripts cannot run yet and no backup exists. The only change on the TV so far is one installed app, Activity Launcher. See [RESEARCH.md](RESEARCH.md) for what other owners did.
+
+What works on this TV without ADB:
+
+- **Installing apps:** download the APK in the TV's Browser (type the full address with `http://` in front, or it becomes a web search), then open it from the Media app's file manager, in the Download folder. The Browser's own downloads screen does not work.
+- **A USB mouse** works and is much easier than the remote in phone-style apps.
+- **Android's real Settings:** in Activity Launcher, launch `com.android.tv.settings` > `.MainSettings`. The About page there unlocks developer mode (Build, 7 presses), and its Android version easter egg shows a "P", confirming Android 9.
+- **Not working:** `.system.development.DevelopmentActivity` and Device Preferences > Developer options both close immediately, before and after unlocking developer mode.
 
 **Run this from a personal computer only.** Do not install ADB on the office laptop.
 
